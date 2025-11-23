@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>GIK339 – Labb 1</title>
+
+    <!-- 
+    Reflektion uppgift 1:
+    1. Placeringen av <script>-taggen spelar roll eftersom koden körs i den ordning webbläsaren läser HTML-dokumentet. 
+       Om scriptet ligger i <head> utan "defer" försöker JavaScript köras innan resten av HTML:en är laddad. 
+       Det kan göra att element inte finns ännu, vilket kan skapa fel.
+
+    2. Attributet "defer" gör att scriptet laddas parallellt med HTML men körs först när hela HTML-dokumentet är färdigladdat.
+       Detta gör att man tryggt kan lägga scriptet i <head> utan att få timing-problem.
+    -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>GIK339 – Labb 1</h1>
+    <p>Öppna konsolen för att se output.</p>
+</body>
+</html>
